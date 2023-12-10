@@ -13,8 +13,8 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7aa1c844-ebca-41f0-a0e9-bc746381dbab)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/1be895c7-9143-4562-9009-aef2c7f0d532)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/747f2ca6-d5a9-4045-b2ce-2b7297c5a4ff)
-
-
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/46862ca8-f06d-4751-8cf1-678f36eb9e36)
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7a36b12a-4d13-4a1f-8996-1092ec265af8)
+
 
 
