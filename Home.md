@@ -8,6 +8,8 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/827ef25b-415c-4436-a57b-c4f47361076f)
 4TH STEP: OUTPUT FOR THE HELLO WORLD IN THE BROWSER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/011df1fd-9405-4ab3-a826-abf37323d4be)
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/14db8315-f26b-454e-93e6-b4cbf25a79cf)
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/46862ca8-f06d-4751-8cf1-678f36eb9e36)
 
 
