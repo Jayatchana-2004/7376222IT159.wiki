@@ -99,15 +99,27 @@
 * 23RD STEP: I INSTALLING THE POSTMAN API
 
 * ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/090c9d31-bddb-4934-875d-1b2c18be171c)
-24TH STEP : CREATE A DIRECTORY for mkdir nodejs-express-mongodb
+
+24TH STEP : CREATE A DIRECTORY for MKDIR NODEJS-express-MONGODB
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/3ab5f2e8-e320-475c-8782-906c87323348)
-25th STEP: npm install express mongoose cores --save
+
+25th STEP: NPM install express mongoose cores --save
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/8837276a-1b05-4b69-9a2c-4bdb74120888)
-26th STEP:
+
+26th STEP: CREATE A FILE FOR SERVER.JS
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/34b6632c-6a05-4b29-a7cf-3f8d16e0801a)
-27TH STEP:
+
+27TH STEP: I MADE A CODE IN THAT SERVER.JS
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/e739b696-8e5a-4bf0-baf6-307b7b1ad84d)
-28th STEP:
+
+28th STEP: I RUN THE CODE USING NODE SERVER.JS
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/74fc4672-ad52-4f20-a2de-360a522c1c99)
-29TH STEP:
+
+29TH STEP:I GET THE OUTPUT IN THE BROWSER BY GIVING THE PORT NUMBER 8080.
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/d39eba82-18e9-47e2-9ca0-a4fdeb5e96e8)
