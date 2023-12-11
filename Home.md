@@ -99,6 +99,8 @@
 * 23RD STEP: I INSTALLING THE POSTMAN API
 
 * ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/090c9d31-bddb-4934-875d-1b2c18be171c)
-24TH STEP : CREATE A DIRECTORY
+24TH STEP : CREATE A DIRECTORY for mkdir nodejs-express-mongodb
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/3ab5f2e8-e320-475c-8782-906c87323348)
+25th STEP: npm install express mongoose cores --save
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/8837276a-1b05-4b69-9a2c-4bdb74120888)
 
