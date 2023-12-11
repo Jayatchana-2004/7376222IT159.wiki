@@ -103,4 +103,6 @@
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/3ab5f2e8-e320-475c-8782-906c87323348)
 25th STEP: npm install express mongoose cores --save
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/8837276a-1b05-4b69-9a2c-4bdb74120888)
+26th STEP:
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/34b6632c-6a05-4b29-a7cf-3f8d16e0801a)
 
