@@ -1,8 +1,8 @@
-                                   " I AM JAYATCHANA ARAVIND ,Welcome to the 7376222IT159 wiki!"
+                                "I AM JAYATCHANA ARAVIND ,Welcome to the 7376222IT159 wiki!"
 
 
-                            "THIS PAGE IS ABOUT MY ONE CREDIT COURSE FOR MEAN STACK DEVELOPMENT. 
-                            THE BELOW CONTENT  ARE THE BASIC THINGS I HAVE LEARNED IN THIS COURSE."
+                            "THIS PAGE IS ABOUT MY ONE CREDIT COURSE FOR MEAN STACK DEVELOPMENT."
+                            "THE BELOW CONTENT  ARE THE BASIC THINGS I HAVE LEARNED IN THIS COURSE."
 
  DATE : 10.12.2023
 
