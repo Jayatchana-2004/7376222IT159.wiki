@@ -23,6 +23,9 @@ Welcome to the 7376222IT159 wiki!
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/a2decd66-99cf-4684-8556-dfdf6e21d792)
 
-
+installing mongo db 👍 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/e910fd82-3f93-429a-91ec-5fdfe8641e49)
+the first commment given in mongo compass collection in sh
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/1f0f6805-d3e1-4909-b4f1-c5217a4f8119)
+
 
