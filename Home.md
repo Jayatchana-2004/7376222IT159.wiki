@@ -105,4 +105,5 @@
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/8837276a-1b05-4b69-9a2c-4bdb74120888)
 26th STEP:
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/34b6632c-6a05-4b29-a7cf-3f8d16e0801a)
-
+27TH STEP:
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/e739b696-8e5a-4bf0-baf6-307b7b1ad84d)
