@@ -1,5 +1,7 @@
 I AM JAYATCHANA ARAVIND ,Welcome to the 7376222IT159 wiki!
 
+DATE : 10.12.2023
+
 1ST STEP:INSTALLATION OF  node.js
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/a4c59b3f-b488-496e-9df3-a6ff1bf21701)
@@ -67,6 +69,8 @@ I AM JAYATCHANA ARAVIND ,Welcome to the 7376222IT159 wiki!
 17TH STEP: I GOT THE VERSION FOR GIT
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/a2decd66-99cf-4684-8556-dfdf6e21d792)
+
+DATE : 11.12.2023
 
 18TH STEP: INSTALLATION OF MONGO DB
 
