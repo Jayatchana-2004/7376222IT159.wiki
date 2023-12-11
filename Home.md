@@ -7,10 +7,11 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/44aade90-1c62-4652-8e5f-e32b353d04aa)
 4TH STEP : CREATE INDEX.JS IN NODE JS
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/827ef25b-415c-4436-a57b-c4f47361076f)
-5TH STEP : CREATE A FOLDER FOR ANGULAR JS
+5TH STEP : TYPE A PORT NUMBER FOR NODEJS IN CMD TO GET THE OUTPUT IN THE BROWSER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/011df1fd-9405-4ab3-a826-abf37323d4be)
-6TH STEP : 
+6TH STEP : CREATE A FOLDER FOR ANGULAR JS
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/14db8315-f26b-454e-93e6-b4cbf25a79cf)
+7TH STEP: 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/15d66239-6a35-4d50-ad6d-806041bb6007)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7aa1c844-ebca-41f0-a0e9-bc746381dbab)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/1be895c7-9143-4562-9009-aef2c7f0d532)
