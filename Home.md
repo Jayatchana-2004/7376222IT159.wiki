@@ -25,9 +25,7 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7a36b12a-4d13-4a1f-8996-1092ec265af8)
 13TH STEP: I FOUND THE OUTPUT FOR EXPRESS.JS IN THE BROWSER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/819b83ed-99c8-4298-9ec4-533465fce35f)
-
-
-
+14TH STEP: CREATE A PORT
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/014239fd-0494-475c-943a-5d63b6799cfa)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/72923080-e38c-432a-bd98-da484b6f1035)
 
