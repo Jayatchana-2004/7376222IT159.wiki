@@ -123,3 +123,9 @@
 29TH STEP:I GET THE OUTPUT IN THE BROWSER BY GIVING THE PORT NUMBER 8080.
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/d39eba82-18e9-47e2-9ca0-a4fdeb5e96e8)
+
+30th STEP:
+
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/9dffa300-0f0d-40bd-ab0e-44bd33d23e43)
+
+
