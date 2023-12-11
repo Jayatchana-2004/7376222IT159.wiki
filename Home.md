@@ -140,5 +140,6 @@ ROUTES => TUTORIAL.ROUTES.JS
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/26973a6c-7eb4-463f-bf54-7e3da45296d0)
 
+33rd STEP: CREATING A REST API IN POSTMAN 
 
-
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/8d99d6f6-93f4-47db-883f-1cb08ac84ba5)
