@@ -17,9 +17,11 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7aa1c844-ebca-41f0-a0e9-bc746381dbab)
 9TH STEP: FINALLY I INSTALL NPM INSTALL ANGULAR PACKAGE
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/1be895c7-9143-4562-9009-aef2c7f0d532)
-
+10TH STEP: I WRITE THE PORT NUMBER FOR ANGULAR JS IN THE CMD PROMPT
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/747f2ca6-d5a9-4045-b2ce-2b7297c5a4ff)
+11TH STEP: FINALLY I GOT THE OUTPUT FOR THE ANGULAR JS IN THE BROWSER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/46862ca8-f06d-4751-8cf1-678f36eb9e36)
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7a36b12a-4d13-4a1f-8996-1092ec265af8)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/819b83ed-99c8-4298-9ec4-533465fce35f)
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/14f3cc4e-de4b-407e-bff8-5c3f013998ef)
