@@ -25,20 +25,21 @@ Welcome to the 7376222IT159 wiki!
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7a36b12a-4d13-4a1f-8996-1092ec265af8)
 13TH STEP: I FOUND THE OUTPUT FOR EXPRESS.JS IN THE BROWSER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/819b83ed-99c8-4298-9ec4-533465fce35f)
-14TH STEP: CREATE A PORT
+14TH STEP: CREATE A PORT FOR CHANGE THE NAME
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/014239fd-0494-475c-943a-5d63b6799cfa)
+15TH STEP: I GOT THE OUTPUT ANOHTER MEMBER
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/72923080-e38c-432a-bd98-da484b6f1035)
-
+16TH STEP: INSTALL THE GIT APP
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/81e16ff5-d5f9-42ad-a0f9-aa56f79c5194)
-
+17TH STEP: I GOT THE VERSION FOR GIT
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/a2decd66-99cf-4684-8556-dfdf6e21d792)
-
-installing mongo db 👍 
+18TH STEP: INSTALLATION OF MONGO DB
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/e910fd82-3f93-429a-91ec-5fdfe8641e49)
-the first commment given in mongo compass collection in sh
+19TH STEP: I WRITE MY COLLECTION IN MONGOSH
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/1f0f6805-d3e1-4909-b4f1-c5217a4f8119)
+20TH STEP: I FIND THE DETAILS COLLECTION FOR MONGOSH
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/7f425640-85fe-4cfc-a82c-5b49b786f2bd)
-
+21TH STEP: FINALLY I FIND THE OUTPUT IN THE WORKPLACE
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/fd33470d-a325-4159-a5f3-c28d29890b81)
 
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/e2e71655-78b7-4397-a3da-c52fb5682a6d)
