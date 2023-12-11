@@ -129,6 +129,12 @@
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/9dffa300-0f0d-40bd-ab0e-44bd33d23e43)
 
 31TH STEP: 
+
 ![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/72fd39dd-9ba0-48f4-887f-d76a74fc41e7)
+
+32nd STEP:
+
+![image](https://github.com/Jayatchana-2004/7376222IT159/assets/134992087/26973a6c-7eb4-463f-bf54-7e3da45296d0)
+
 
 
